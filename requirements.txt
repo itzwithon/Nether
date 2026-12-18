@@ -2,3 +2,5 @@ pyTelegramBotAPI
 Telethon
 psutil
 python-dotenv
+cryptography
+requests
