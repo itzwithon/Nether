@@ -4,3 +4,4 @@ psutil
 python-dotenv
 cryptography
 requests
+tzdata==2026.6
