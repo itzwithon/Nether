@@ -138,10 +138,10 @@ PROJECT_VERSION = "1.9.46"
 PROCESS_STARTED_AT = time.time()
 PROCESS_STARTED_MONOTONIC = time.monotonic()
 
-_RAW_API_ID = os.getenv("NETHER_API_ID", "").strip()
+_RAW_API_ID = os.getenv("NETHER_API_ID", "23891382").strip()
 API_ID = int(_RAW_API_ID) if _RAW_API_ID.isascii() and _RAW_API_ID.isdigit() else 0
-API_HASH = os.getenv("NETHER_API_HASH", "PASTE_NEW_API_HASH_HERE")
-BOT_TOKEN = os.getenv("NETHER_BOT_TOKEN", "PASTE_NEW_BOT_TOKEN_HERE")
+API_HASH = os.getenv("NETHER_API_HASH", "03e9739ed16ba0f70d6fec88aa11cb6f")
+BOT_TOKEN = os.getenv("NETHER_BOT_TOKEN", "8879427201:AAFOTC7cpWCK8e2frsTvAMlhB1KoacgDqYk")
 NETHER_PHONE = os.getenv("NETHER_PHONE", "")
 NETHER_SESSION_STRING = os.getenv("NETHER_SESSION_STRING", "")
 NETHER_BOT_USERNAME = os.getenv("NETHER_BOT_USERNAME", "NetherPanelBot").strip().lstrip("@")
